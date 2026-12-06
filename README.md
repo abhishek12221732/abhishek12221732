@@ -15,10 +15,6 @@
 
 ---
 
-### 🌱 Currently Learning
-- Next.js
-- Flask
-
 ### 💬 Ask Me About
 - React
 - Flutter
