@@ -1,54 +1,97 @@
 
+<!-- START -->
 
-<div align="left">
+<!-- Animated Wave Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:0c4a6e,100:09090b&height=190&section=header&text=Abhishek%20Kumar%20Yadav&fontSize=42&fontColor=f4f4f5&fontAlignY=38&desc=AI%20Product%20Engineer%20%C2%B7%20SDE-I%20%40%20Galaxy.ai%20%C2%B7%20Founder%20%40%20Team%20Hazelnut&descSize=15&descAlignY=62&descColor=38bdf8&animation=fadeIn" alt="Abhishek Kumar Yadav Header" width="100%" />
+</p>
 
-# Abhishek Kumar Yadav
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <a href="https://abhishek12221732.github.io/portfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=SDE-I+(Mobile)+at+Galaxy.ai+(Magica+AI);Founder+at+Team+Hazelnut+%C2%B7+10%2C000%2B+Play+Store+Installs;Flutter+%C2%B7+SwiftUI+(iOS+Liquid+Glass)+%C2%B7+Full-Stack+Systems" alt="Typing SVG" />
+  </a>
+</p>
 
-**AI Product Engineer · SDE-I at [Galaxy.ai (Magica AI)](https://galaxy.ai) · Founder at [Team Hazelnut](https://teamhazelnut.github.io/teamhazelnut/)**
-
-Building high-craft cross-platform mobile apps, native iOS integrations, and full-stack cloud systems.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-09090b?style=flat-square&logo=vercel&logoColor=white)](https://abhishek12221732.github.io/portfolio/)
-[![Resume](https://img.shields.io/badge/Resume-09090b?style=flat-square&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/19P7yvLsOjNXLzU6jmrHF3RNjzL_Vh9-E/view?usp=sharing)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-09090b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekkumar1732/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-09090b?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/abhishek1732/)
-[![Email](https://img.shields.io/badge/Email-09090b?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:abhishek91272@gmail.com)
-
-</div>
+<!-- Action Badges -->
+<p align="center">
+  <a href="https://abhishek12221732.github.io/portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-09090b?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
+  </a>
+  <a href="https://drive.google.com/file/d/19P7yvLsOjNXLzU6jmrHF3RNjzL_Vh9-E/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/Resume-09090b?style=for-the-badge&logo=readthedocs&logoColor=34d399" alt="Resume" />
+  </a>
+  <a href="https://www.linkedin.com/in/abhishekkumar1732/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/abhishek1732/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-09090b?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
+  <a href="mailto:abhishek91272@gmail.com">
+    <img src="https://img.shields.io/badge/Email-09090b?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+</p>
 
 ---
 
-### Currently
+### ⚡ What I'm Building
 
-- **SDE-I (Mobile App Team) @ Galaxy.ai (Magica AI)** *(Nov 2026 – Present · Promoted from SDE Intern, May – Nov 2026)*
-  - Engineering core cross-platform experiences for **Magica AI** on iOS and Android using **Flutter** & **SwiftUI**.
-  - Architected the standalone **Tools** feature with upfront credit cost estimation, **v2 billing & credit usage tracking**, and native **SwiftUI iOS Liquid Glass** platform views.
-- **Founder @ Team Hazelnut** *(Jan 2025 – Present)*
-  - Shipping & monetizing consumer apps on Google Play (**10,000+ combined installs**).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Galaxy.ai (Magica AI) — SDE-I</h4>
+      <sub>Nov 2026 – Present · Promoted from SDE Intern (May – Nov 2026)</sub>
+      <br/><br/>
+      <ul>
+        <li>Engineering core <b>Flutter</b> &amp; <b>SwiftUI</b> mobile experiences for an all-in-one AI super agent on iOS &amp; Android.</li>
+        <li>Architected the standalone <b>Tools</b> feature with upfront credit estimation &amp; <b>v2 billing / paywalls</b>.</li>
+        <li>Bridged native <b>SwiftUI iOS Liquid Glass</b> platform views into Flutter.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Team Hazelnut — Founder</h4>
+      <sub>Jan 2025 – Present · Indie App Studio</sub>
+      <br/><br/>
+      <ul>
+        <li><b><a href="https://play.google.com/store/apps/details?id=com.hazelnut.whatsapp_pdf_converter">Chat to PDF Converter</a></b> — <b>7,000+</b> installs · <b>5.0 ★</b> (68 reviews) · <b>~₹4K/mo</b> (Flutter, Regex Parser, RevenueCat).</li>
+        <li><b><a href="https://play.google.com/store/apps/details?id=com.feelings.app">Feelings</a></b> — <b>3,000+</b> installs · Offline-first real-time app with <code>&lt;150ms</code> Firestore sync &amp; Cloud Functions.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Shipped Products
+### 📱 Shipped Products
 
-| Product | What it is | Stack | Traction |
+| Product | Description | Stack | Traction |
 | :--- | :--- | :--- | :--- |
-| **[Chat to PDF Converter](https://play.google.com/store/apps/details?id=com.hazelnut.whatsapp_pdf_converter)** | Multi-language WhatsApp chat-to-PDF utility with embedded media & Share Intent | Flutter, Regex Parser, RevenueCat | **7,000+ installs · 5.0 ★ (68 reviews) · ~₹4K/mo** |
-| **[Feelings](https://play.google.com/store/apps/details?id=com.feelings.app)** | Real-time, offline-first relationship platform (Play Store + PWA) | Flutter, Firebase, Cloud Functions | **3,000+ installs · <150ms sync** |
-| **[Cumin Dashboard](https://github.com/abhishek12221732/cumin-dashboard)** | Multi-tenant RBAC project management platform (20+ REST APIs) | React, Flask, PostgreSQL, Docker, AWS EKS | **100+ concurrent users · <200ms API** |
-| **[Founder Dashboard](https://github.com/abhishek12221732/founder-dashboard)** | Role-based internal tooling OS with server-side pagination & audit logs | React, TypeScript, Supabase | **Live on Vercel** |
+| **[Chat to PDF Converter](https://play.google.com/store/apps/details?id=com.hazelnut.whatsapp_pdf_converter)** | Multi-language WhatsApp chat-to-PDF utility with embedded images & Share Intent | `Flutter` `Regex` `RevenueCat` | **7,000+ installs · 5.0 ★** |
+| **[Feelings](https://play.google.com/store/apps/details?id=com.feelings.app)** | Real-time relationship platform (Google Play + PWA) | `Flutter` `Firebase` `Cloud Functions` | **3,000+ installs · <150ms sync** |
+| **[Cumin Dashboard](https://github.com/abhishek12221732/cumin-dashboard)** | Multi-tenant RBAC project management platform (20+ REST APIs) | `React` `Flask` `PostgreSQL` `Docker` | **100+ concurrent users** |
+| **[Founder Dashboard](https://github.com/abhishek12221732/founder-dashboard)** | Role-based internal tooling OS with server-side pagination & audit logs | `React` `TypeScript` `Supabase` | **Live on Vercel** |
 
 ---
 
-### Core Stack
+### 🛠️ Tech Stack
 
-- **Mobile & Native:** `Flutter` · `Dart` · `SwiftUI` · `iOS Platform Views` · `RevenueCat`
-- **Frontend:** `React` · `TypeScript` · `Next.js` · `Tailwind CSS`
-- **Backend & Data:** `Node.js` · `Flask` · `Firebase` · `Cloud Functions` · `Supabase` · `PostgreSQL`
-- **Cloud & DevOps:** `AWS (EKS, EC2)` · `Docker` · `Kubernetes` · `Helm` · `GitHub Actions`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,swift,react,ts,js,nextjs,tailwind,nodejs,express,python,flask,django,firebase,supabase,postgres,docker,gcp,githubactions,git&perline=10&theme=dark" alt="Tech Stack Icons" />
+</p>
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishek12221732&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f4f4f5&text_color=a1a1aa&icon_color=38bdf8" alt="Abhishek's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek12221732&layout=compact&hide_border=true&bg_color=0d1117&title_color=f4f4f5&text_color=a1a1aa" alt="Top Languages" height="165" />
-</div>
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abhishek12221732/abhishek12221732/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
+
+---
+
+<!-- Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:0c4a6e,100:09090b&height=90&section=footer" alt="Footer Wave" width="100%" />
+</p>
+
+<!-- END -->
