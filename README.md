@@ -1,10 +1,4 @@
-# GitHub Profile README (`abhishek12221732/abhishek12221732`)
 
-Copy everything between the `<!-- START -->` and `<!-- END -->` markers below into the `README.md` of your `abhishek12221732/abhishek12221732` repository.
-
----
-
-<!-- START -->
 
 <div align="left">
 
@@ -58,22 +52,3 @@ Building high-craft cross-platform mobile apps, native iOS integrations, and ful
   <img src="https://github-readme-stats.vercel.app/api?username=abhishek12221732&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f4f4f5&text_color=a1a1aa&icon_color=38bdf8" alt="Abhishek's GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek12221732&layout=compact&hide_border=true&bg_color=0d1117&title_color=f4f4f5&text_color=a1a1aa" alt="Top Languages" height="165" />
 </div>
-
-<!-- END -->
-
----
-
-## GitHub Profile Setup Checklist (Make Your Profile Stand Out)
-
-1. **Pin your top 4–6 repositories:**
-   - `portfolio` (update repo description + add live URL `https://abhishek12221732.github.io/portfolio/`)
-   - `connect-public` (Feelings)
-   - `cumin-dashboard`
-   - `founder-dashboard`
-   - Add clean 1-line descriptions & topic tags (`flutter`, `react`, `typescript`, `firebase`, `aws`) to each pinned repo.
-2. **Update your GitHub Bio (Settings → Profile):**
-   - **Bio:** `AI Product Engineer · SDE-I @ Galaxy.ai (Magica AI) · Founder @ Team Hazelnut`
-   - **Website:** `https://abhishek12221732.github.io/portfolio/`
-   - **Company:** `@Galaxy.ai` (or `Galaxy.ai (Magica AI)`)
-3. **Optional Custom Domain (`.me` via GitHub Student Developer Pack):**
-   - Since you graduated in 2026, check if your GitHub Student Developer Pack is still active — Namecheap / Name.com offer a free 1-year `.me` domain. Once claimed, add a `CNAME` file in `public/` and point DNS `A` records to GitHub Pages.
