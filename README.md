@@ -39,7 +39,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Galaxy.ai (Magica AI) — SDE-I</h4>
+      <h4>🚀 Galaxy.ai (Magica AI) — SDE-I</h4>
       <sub>Nov 2026 – Present · Promoted from SDE Intern (May – Nov 2026)</sub>
       <br/><br/>
       <ul>
@@ -49,7 +49,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>Team Hazelnut — Founder</h4>
+      <h4>🌰 Team Hazelnut — Founder</h4>
       <sub>Jan 2025 – Present · Indie App Studio</sub>
       <br/><br/>
       <ul>
@@ -81,10 +81,10 @@
 
 ---
 
-### 🐍 Contribution Snake
+### 🌆 3D Contribution Skyline
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abhishek12221732/abhishek12221732/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/abhishek12221732/abhishek12221732/main/profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" width="100%" />
 </p>
 
 ---
